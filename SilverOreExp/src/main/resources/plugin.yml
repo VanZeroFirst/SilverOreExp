@@ -1,0 +1,6 @@
+name: SilverOreExp
+version: '${project.version}'
+main: silveroreexp.silveroreexp.SilverOreExp
+api-version: 1.16
+author: You
+description: Customizable XP drop from all ores.
